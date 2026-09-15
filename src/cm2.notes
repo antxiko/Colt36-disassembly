@@ -177,7 +177,6 @@ B 0xE300 origen, porque el cuanto y el adonde siguen puestos de antes.
 
 L 0xE300 usr1   DEFUSR1: copia BC bytes de la RAM (HL) a la memoria de video (DE)
 C 0xE30D la rutina del sistema que hace la copia a video
-C 0xE311 dos bytes de relleno hasta la rutina siguiente
 
 D 0xE311 0xE313 relleno   Dos bytes de relleno entre las dos rutinas, para que la segunda empiece en 0xE313
 
