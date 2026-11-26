@@ -30,7 +30,6 @@ if the block's layout were wrong, what came out would be noise. Instead you get
 an assembled scene, bottles standing on their shelves and the stockade lined up.
 Somebody drew it and then decided not to use it.
 
-
 ## The forgotten offcut at 0xD9A0
 
 The bandits' hiding places live at 0xD900: ten per level, four bytes each, forty bytes per level, 160 in all. The program indexes them with `K%=INT(RND(-TIME)*10)*4+&HD900+40*(N%-1)`, so the highest address it ever reads is 0xD99F.

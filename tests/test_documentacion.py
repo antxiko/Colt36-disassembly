@@ -741,7 +741,7 @@ class TestLaHuellaDeLaRamSinInicializar(unittest.TestCase):
         self.assertEqual(encaje(0x8F6B + 0x3E8), 226)
 
     def test_las_cifras_publicadas_son_esas(self):
-        for fichero in ("FINDINGS.md", os.path.join("es", "HALLAZGOS.md")):
+        for fichero in ("CURIOSITIES.md", os.path.join("es", "CURIOSIDADES.md")):
             t = doc(fichero)
             self.assertIn("282", t)
             self.assertIn("226", t)

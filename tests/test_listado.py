@@ -27,7 +27,7 @@ class TestLaCifraDeLaPortada(unittest.TestCase):
                 for nombre in re.findall(r"(?m)^([A-Za-z_]\w*):", f.read()):
                     if not nombre.startswith("DATA_"):
                         et.add(nombre)
-        with open(os.path.join(RAIZ, "tools", "make_web.py"), encoding="utf-8") as f:
+        with open(os.path.join(RAIZ, "tools", "contenido_web.py"), encoding="utf-8") as f:
             web = f.read()
         publicadas = re.findall(r'\("(\d+)", "(?:routines and tables named|'
                                 r'rutinas y tablas bautizadas)"\)', web)

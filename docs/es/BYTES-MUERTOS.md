@@ -30,7 +30,6 @@ algo más que una curiosidad: si el reparto del bloque estuviera mal, de ahí
 saldría ruido. Sale una escena montada, con sus botellas colocadas sobre los
 estantes y su empalizada alineada. Alguien la dibujó y luego decidió no usarla.
 
-
 ## El recorte olvidado de 0xD9A0
 
 Los escondites de los bandidos viven en 0xD900: diez por nivel, cuatro bytes cada uno, cuarenta bytes por nivel, 160 en total. El programa los indexa con `K%=INT(RND(-TIME)*10)*4+&HD900+40*(N%-1)`, así que la dirección más alta que llega a leer es 0xD99F.

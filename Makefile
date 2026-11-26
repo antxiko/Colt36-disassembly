@@ -187,13 +187,18 @@ imagenes: extracted/.stamp
 # La web de GitHub Pages: ingles en docs/ y castellano en docs/es/. El diseno es
 # el compartido por la serie (tools/estilo_web.py) y las paginas salen
 # autocontenidas, con las imagenes embebidas.
+# La web: en el repositorio solo van las paginas en markdown; GitHub Pages las
+# convierte con Jekyll (tools/jekyll.py escribe su configuracion y plantillas).
+# La portada la monta make_web.py con lo de tools/contenido_web.py. Para
+# comprobar los enlaces se construye en local con el mismo Jekyll (3.10).
+JEKYLL ?= C:/msys64/mingw64/bin/ruby C:/msys64/mingw64/bin/jekyll
 web: imagenes
-	python3 tools/md2html.py docs en
-	python3 tools/md2html.py docs/es es
-	python3 tools/make_web.py work/CM2.raw docs/imagenes docs/index.html en
-	python3 tools/make_web.py work/CM2.raw docs/imagenes docs/es/index.html es
-	@touch docs/.nojekyll
-	@python3 tools/check_enlaces.py docs
+	python3 tools/jekyll.py docs
+	python3 tools/make_web.py docs/imagenes docs/index.html en
+	python3 tools/make_web.py docs/imagenes docs/es/index.html es
+	rm -rf work/_site
+	$(JEKYLL) build -s docs -d work/_site
+	python3 tools/check_enlaces.py work/_site
 
 # Los unicos bytes de la cinta que este trabajo NO sabe explicar. Saca los tres
 # trozos a work/ y mide lo que se ha medido sobre ellos, para que cualquiera

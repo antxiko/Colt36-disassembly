@@ -25,7 +25,7 @@ a{color:var(--cyan)}
 img{image-rendering:pixelated;max-width:100%;height:auto;display:block}
 header.top{display:flex;flex-direction:column;align-items:center;gap:1.5rem;
   padding:4rem 0 2rem;text-align:center}
-header.top img{width:min(100%,640px)}
+header.top img{width:min(100%,642px)}
 .claim{max-width:60ch;color:var(--suave);font-size:1.05rem}
 .claim b{color:var(--tinta);font-weight:400}
 .ficha{display:flex;flex-wrap:wrap;justify-content:center;gap:0 1.5rem;width:100%;
@@ -73,4 +73,17 @@ td.num{font-variant-numeric:tabular-nums;color:var(--oro)}
 .dir{font-variant-numeric:tabular-nums;color:var(--verde)}
 footer{margin-top:5rem;padding-top:1.5rem;border-top:1px solid var(--linea);
   color:var(--suave);font-size:12px}
+
+/* Aviso de trabajo en curso: tiene que verse antes que las cifras, porque un
+   100% mal leido hace mas dano que no ponerlo. */
+.aviso{background:#3a2a10;border-left:3px solid var(--oro);margin:1.5rem auto;
+  padding:1rem 1.2rem;max-width:900px;border-radius:4px}
+.aviso p{margin:0;color:var(--tinta);font-size:15px;line-height:1.65}
+.galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:1.5rem;margin:1.5rem 0}
+.galeria figure{margin:0}
+.galeria img{width:100%;height:auto;image-rendering:pixelated;
+  border:1px solid var(--linea);border-radius:3px}
+.galeria figcaption{color:var(--suave);font-size:13px;margin-top:.5rem}
+audio{display:block;width:100%;max-width:640px;margin:.75rem 0 1.5rem}
 """
